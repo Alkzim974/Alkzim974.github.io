@@ -12,7 +12,7 @@ export const Hero = () => {
         <Section className="flex max-md:flex-col items-start gap-4">
             <div className="flex-[3] w-full flex flex-col gap-2">
                 <h2 className="font-caption font-bold text-5xl text-primary">Alexandre Casimir</h2>
-                <h3 className="text-3xl font caption">Developper FrontEnd</h3>
+                <h3 className="text-3xl font caption">Developer FrontEnd</h3>
                 <p className="text-base">
                    I love creating website on <Code>Internet</Code>, my favorite is <Code>HTML</Code> and <Code>Javascript</Code>.
                    Live on <Code><TwitchIcon size={12} className="inline"/> Twitch</Code>.
